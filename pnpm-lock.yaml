@@ -208,8 +208,8 @@ importers:
         specifier: 1.11.0
         version: 1.11.0(@emnapi/runtime@1.11.3)(typescript@6.0.3)
       '@percy/cli':
-        specifier: 1.33.1
-        version: 1.33.1(supports-color@10.2.2)(typescript@6.0.3)
+        specifier: 1.33.2
+        version: 1.33.2(supports-color@10.2.2)(typescript@6.0.3)
       '@tailwindcss/vite':
         specifier: 4.2.2
         version: 4.2.2(vite@8.4.2(@types/node@26.6.11)(esbuild@0.28.2)(jiti@2.7.0)(yaml@2.9.1))
@@ -1291,81 +1291,81 @@ packages:
   '@oxc-project/types@0.161.0':
     resolution: {integrity: sha512-9vJdwWhmlmA/bqykS4fdREI7aDvCjoYucXAB8ARsIZWFLx/1NeNXhTPgQab6ZuDp99exJXBlY1mY/oJf7rXYqg==}
 
-  '@percy/cli-app@1.33.1':
-    resolution: {integrity: sha512-u2ZN8+0LD9btphRSQDrRzFBk6r05pNM7Rw2kU7JBWX9Nl2XIen7lcys0m1x2ReS1f/yA8rrBMmmOSgAoAMXD9w==}
+  '@percy/cli-app@1.33.2':
+    resolution: {integrity: sha512-5Z+2sdsilQjkvI7DpJHm+cDK4dWMcXM42zBVXFDnDI3Wo40x5Ph0k5T7sYG1wpEWIDkzvjJG21GDtTBwGKmD7A==}
     engines: {node: '>=14'}
 
-  '@percy/cli-build@1.33.1':
-    resolution: {integrity: sha512-WtQTb+aFI8rKpoD1cqewMVFGzC8pDgbgDuWucrPJpnA6J75mtQB+aHAq6vdUljWDdaZGfDwQmqQW7flMBk0J9A==}
+  '@percy/cli-build@1.33.2':
+    resolution: {integrity: sha512-pSGI+1g0UkmKzbUQTdnGZw5uI13lI4cApjf8DSOhG9CiGXCpbBX/KTjypo20MyMHCW2nCwWmFTTGivJq/WC4CA==}
     engines: {node: '>=14'}
 
-  '@percy/cli-command@1.33.1':
-    resolution: {integrity: sha512-qh9xQ8Xbf53jItbGEWvhzhXkwI6Rw2yTmQr1vAzINVUhcYl+7tovhpUaRSXl6I3jRiMDiCoJ0wPRnWdO3LB6vg==}
-    engines: {node: '>=14'}
-    hasBin: true
-
-  '@percy/cli-config@1.33.1':
-    resolution: {integrity: sha512-y4FwEnapAarEIlBl5f+iHWwSfdO1md3aAt7ZaUEwI1l426jm6TV44WAKuc4m51VDoikp1gQIWUGEIMfKwsGrrQ==}
-    engines: {node: '>=14'}
-
-  '@percy/cli-doctor@1.33.1':
-    resolution: {integrity: sha512-j8CDCxoP5sNfM8mNlAsh9OH4IWam+NofdiKRE51WVskFZ8AGuEb3HbNaIY7YuV4AStOIYTs/3nMI/NHs8iKoQQ==}
-    engines: {node: '>=14'}
-
-  '@percy/cli-exec@1.33.1':
-    resolution: {integrity: sha512-OK0kZUp9N2czq8oustKbhhOHtR1HrIRWvlRlXEA2XBrWZ6ODK0tBVmdPpP3NTJmeVGHOHk3qVRsBGwz98rwxSQ==}
-    engines: {node: '>=14'}
-
-  '@percy/cli-pdf@1.33.1':
-    resolution: {integrity: sha512-yd6NRezKOtWMAnOWTcFTzdXflO6X5QuW/DFxHpSw1RT1UaTbZ2Ct+qeOTYnnnU2fSu0zFvmPTzY36/aLRVlsQg==}
-    engines: {node: '>=14'}
-
-  '@percy/cli-snapshot@1.33.1':
-    resolution: {integrity: sha512-H/Q//bjctVf6WNBuMBcF/wBNcIMZjUpFLyuFuWrt7HrVCyQSriZmigkS5BVVSLrT4QUVWZ+QyDdm6nd7iQspQQ==}
-    engines: {node: '>=14'}
-
-  '@percy/cli-upload@1.33.1':
-    resolution: {integrity: sha512-m9MdsycflR+nQjkRSsFONNTyt61CtL3DHRCySIN79KCmICsTWYHaUypcfflnCM+yuqpwhdaX37DeAne5nCdy/Q==}
-    engines: {node: '>=14'}
-
-  '@percy/cli@1.33.1':
-    resolution: {integrity: sha512-8ZMJ0gJwWGqJLsemV470tyJ8k5JJiS2Y2FUmszEaIj6jwT0YJ1DGQ0KrtWwhCepfpchhdKvE2OydnJQt2oma9w==}
+  '@percy/cli-command@1.33.2':
+    resolution: {integrity: sha512-vKikC0YN6sp3/ck87aPoAPx+7Dq+XDp7e7FqlTr+4s3r+TMXTu2zRV66FBQZzp0t71FLmrpeNCzm7AAHdbgXJQ==}
     engines: {node: '>=14'}
     hasBin: true
 
-  '@percy/client@1.33.1':
-    resolution: {integrity: sha512-TR2hNvCfiaYeR2wbkvrPAJv3b/sxbSihsZDze/Sm3unioOK5GeIaXSno3SZ1g+GKWLsOWjR25IzcLsfPy7MUxA==}
+  '@percy/cli-config@1.33.2':
+    resolution: {integrity: sha512-lbX0idHWc8GukLLKORxBhitqziNnWoOeNkV2xDkbZWEnl/0fDqGPGqaXhyd+B49oqiu6CJLbpL0oQMf4IMVsYw==}
     engines: {node: '>=14'}
 
-  '@percy/config@1.33.1':
-    resolution: {integrity: sha512-2k6HvD4AVlLjdrySotfOb0t9KpHqmhz4d6i4SKU/5aUiH2cIOtm7KrTqNR77MBcZTZUC8ccztCYYVjFKiWaHtw==}
+  '@percy/cli-doctor@1.33.2':
+    resolution: {integrity: sha512-BbLLKGfogirMqSyWQ+ybv+YZlLGuLUv+A1w2vPSPMTGouwiuvUgB5IkofWgL6bhzKOCU6RKkgtblLjDIdRc8fQ==}
     engines: {node: '>=14'}
 
-  '@percy/core@1.33.1':
-    resolution: {integrity: sha512-PjgtKZS1knlcyImpm7cQHeN0HtaLB1fJzXl6crIjF7iO0CKk+sKUtY2FGW5zdWUgpouoEX6PHoQ/uUeW/ziGNQ==}
+  '@percy/cli-exec@1.33.2':
+    resolution: {integrity: sha512-PwVbNvLScMSVb6tFv0wp6G51TZTF6sbdrPaRPKFYVr3tbxmHKDvb3WPaO5EjJ6Q2nqN+1dKmKTr4BzDbvBgcnw==}
     engines: {node: '>=14'}
 
-  '@percy/dom@1.33.1':
-    resolution: {integrity: sha512-nvoedSDwPc6JfLWfCCHzhiIBbOLPlljYsqDZUDD3v4LC3Qm14aEDZ8/4t0Nfl1Af6MITAiyzztNRvh6baZARdQ==}
-
-  '@percy/env@1.33.1':
-    resolution: {integrity: sha512-Sm7QrInP0ze1uOegR/8fwDV5zUgucAlc1cBYy/8n7ghxvVZPv2bLXzaAvUrP3YT1whZU1+VbYLMrY0AP86KDNw==}
+  '@percy/cli-pdf@1.33.2':
+    resolution: {integrity: sha512-ROjvGkI+8olNamiy9ndzDnPPELgtfCf1eq2zXzfqE5QjCwELBEuhT3PdQxvH5usILl8Swz3MKaUlvSU0qfn/Kg==}
     engines: {node: '>=14'}
 
-  '@percy/logger@1.33.1':
-    resolution: {integrity: sha512-i5LG6KSNLAQh6ii+7ddM5MOG2rbSkX5tFoauSZDO5GT59NJ0hcUKtqsZwQZDBzPHvZC6eMcP/zZdrWdmAjN5vg==}
+  '@percy/cli-snapshot@1.33.2':
+    resolution: {integrity: sha512-lrDFoWPqlbca/aqN+HwWK6orxY+KJ2iWc0G3Rv3vuGQE2YIz0h7IXfsdtJcOHerwX+IdeNcjZ0EcZX731S95tg==}
     engines: {node: '>=14'}
 
-  '@percy/monitoring@1.33.1':
-    resolution: {integrity: sha512-eyrpfh0jhHu2QPR2dD5KLT52ppEzdLizK+lRxSAfCb/A0QDhpWkDmDL38G8/lCdP2MUGgzrSyLfHWvafhi2fLQ==}
+  '@percy/cli-upload@1.33.2':
+    resolution: {integrity: sha512-xyuWhs3K3oPwI1tbHfY+UXeIk7bQdQMk00KCrQ1awAXkrk1gsUsnL9qSO0nwQcp1TRXNDuXBxXnHtUmt4RjdCQ==}
     engines: {node: '>=14'}
 
-  '@percy/sdk-utils@1.33.1':
-    resolution: {integrity: sha512-sPNTXMcaYlfZ4ZoaBd7bhqQtadLWKyvkZDQPhkqsZnPM5M2Xtw1IlDYIBRxIDz9NxIndxo2FOSulRyebZiNieA==}
+  '@percy/cli@1.33.2':
+    resolution: {integrity: sha512-mVyArwvV053wcXI68CQQz3oijy4JPlxvxTsgVt5bUw9PCaXVekX8ELCpR3LYu/dEvrEDBXsm3Rnkr7XbA95XEA==}
+    engines: {node: '>=14'}
+    hasBin: true
+
+  '@percy/client@1.33.2':
+    resolution: {integrity: sha512-F04G0JRgYz/4kSYLt9Ck9iT+R3+x7fBQLyTG7h+Or7HgxL/8Ln1j2YwBNSTUgRtimhJRiC4GyU8TeSNuCH1HJw==}
     engines: {node: '>=14'}
 
-  '@percy/webdriver-utils@1.33.1':
-    resolution: {integrity: sha512-BAM9Eb26ODmufC726EEusFZWWT9LlA7fr7UNVQyXYSHEa7M6U1cYSVX3FVGydOjCwCYtQ0KuEt6y7ex2mcTjFQ==}
+  '@percy/config@1.33.2':
+    resolution: {integrity: sha512-7TFCK/sTRhP13uBAQVk3NoP9qVNZuSBU8OTuW4hc7f2o60rOPNKr1CXMOhLsyNw2VxaeA7YQlhRgfj/0TtTCtA==}
+    engines: {node: '>=14'}
+
+  '@percy/core@1.33.2':
+    resolution: {integrity: sha512-/on9VcpfuFbBjFzImk+0e6SadzfcriRSEOM7AAdo4C/5nUYjk2BabaBvH63HZe0ahJQC8DAbJrugDpYl9fNr1g==}
+    engines: {node: '>=14'}
+
+  '@percy/dom@1.33.2':
+    resolution: {integrity: sha512-s8soIRoRqDzHcT2+Dq5D8QhyApdeceTXnXvEfet9BJCMtZxAps7JNXijnUvL4Q5sKVgkauXv93bDk6kJfztVLQ==}
+
+  '@percy/env@1.33.2':
+    resolution: {integrity: sha512-cNdqeEpbKNf7AJRo+ofXD1h9csD0wS6sdawPgeND3b1o2r0YHj0k68K409H+oV24dtAddLpI9LGJZNbtNHLSmQ==}
+    engines: {node: '>=14'}
+
+  '@percy/logger@1.33.2':
+    resolution: {integrity: sha512-APIjTMzORYrPz94WockJTq5d3JTXkHX6kQOTZ9sKd1g7pdrGcjXX9zBa4QH/2vAXnFSVlrjn/htWktYwgfCVRA==}
+    engines: {node: '>=14'}
+
+  '@percy/monitoring@1.33.2':
+    resolution: {integrity: sha512-kshN0e6rbUKp33A0sYXHLay6NvHiV84JLCKcwuO5AqQL4N75KhP6FdYmXvMFVikI1jDYiCji1EKN78SnwrDbsg==}
+    engines: {node: '>=14'}
+
+  '@percy/sdk-utils@1.33.2':
+    resolution: {integrity: sha512-8p9heEWBLwe+RLyV9/fsAnh60eZL5HwP34lGoXlQ6hDjuFlEjI9Mvct+nzwHbIGLhu2+iS+zt9mne3gswJFzoQ==}
+    engines: {node: '>=14'}
+
+  '@percy/webdriver-utils@1.33.2':
+    resolution: {integrity: sha512-Begyl0xigNXvOmsME7QyDi3yVVPKlNdhQnuGhDwqkWeohZaLC76K+BPnG4S7Vg3wwcXVR2iFDL0TsA1rcclhog==}
     engines: {node: '>=14'}
 
   '@pnpm/crypto.base32-hash@1.0.1':
@@ -2931,9 +2931,9 @@ packages:
   minimatch@3.1.5:
     resolution: {integrity: sha512-VgjWUsnnT6n+NUk6eZq77zeFdpW2LWDzP6zFGrCbHXiYNul5Dzqk2HHQ5uFH2DNW5Xbp8+jVzaeNt94ssEEl4w==}
 
-  minimatch@9.0.9:
-    resolution: {integrity: sha512-OBwBN9AL4dqmETlpS2zasx+vTeWclWzkblfZk7KTA5j3jeOONz/tRCnZomUyvNg83wL5Zv9Ss6HMJXAgL8R2Yg==}
-    engines: {node: '>=16 || 14 >=14.17'}
+  minimatch@5.1.9:
+    resolution: {integrity: sha512-7o1wEA2RyMP7Iu7GNba9vc0RWWGACJOCZBJX2GJWip0ikV+wcOsgVuY9uE8CPiyQhkGFSlhuSkZPavN7u1c2Fw==}
+    engines: {node: '>=10'}
 
   minimist@1.2.8:
     resolution: {integrity: sha512-2yyAR8qBkN3YuheJanUpWC5U3bb5osDywNB8RzDVlDwDHbocAJveqqj1u8+SVD7jkWT4yvsHCpWqqWqAxb0zCA==}
@@ -3935,18 +3935,6 @@ packages:
   wrappy@1.0.2:
     resolution: {integrity: sha512-l4Sp/DRseor9wL6EvV2+TuQn63dMkPjZ/sp9XkghTEbV9KlPS1xUsZ3u7/IQO4wxtcFB4bgpQPRcR3QCvezPcQ==}
 
-  ws@8.21.2:
-    resolution: {integrity: sha512-54dMVAo4WIe6SKy3vBgN+9bJZqqQ8IMRevAkOLQALhi49qkkQDQfWdAZ8KQlXiEabw88ARXXdUrlvtbKQX+aKw==}
-    engines: {node: '>=10.0.0'}
-    peerDependencies:
-      bufferutil: ^4.0.1
-      utf-8-validate: '>=5.0.2'
-    peerDependenciesMeta:
-      bufferutil:
-        optional: true
-      utf-8-validate:
-        optional: true
-
   ws@8.23.1:
     resolution: {integrity: sha512-1rzWDSN0NOi3tpwgHsQExjWRoKUGtjCkJ2gZRaaRtzhYLboMytOI9pj9PU7yCgY37auqdd4OyLofZDbkeuZmPA==}
     engines: {node: '>=10.0.0'}
@@ -4844,30 +4832,30 @@ snapshots:
 
   '@oxc-project/types@0.161.0': {}
 
-  '@percy/cli-app@1.33.1(supports-color@10.2.2)(typescript@6.0.3)':
+  '@percy/cli-app@1.33.2(supports-color@10.2.2)(typescript@6.0.3)':
     dependencies:
-      '@percy/cli-command': 1.33.1(supports-color@10.2.2)(typescript@6.0.3)
-      '@percy/cli-exec': 1.33.1(supports-color@10.2.2)(typescript@6.0.3)
+      '@percy/cli-command': 1.33.2(supports-color@10.2.2)(typescript@6.0.3)
+      '@percy/cli-exec': 1.33.2(supports-color@10.2.2)(typescript@6.0.3)
     transitivePeerDependencies:
       - bufferutil
       - supports-color
       - typescript
       - utf-8-validate
 
-  '@percy/cli-build@1.33.1(supports-color@10.2.2)(typescript@6.0.3)':
+  '@percy/cli-build@1.33.2(supports-color@10.2.2)(typescript@6.0.3)':
     dependencies:
-      '@percy/cli-command': 1.33.1(supports-color@10.2.2)(typescript@6.0.3)
+      '@percy/cli-command': 1.33.2(supports-color@10.2.2)(typescript@6.0.3)
     transitivePeerDependencies:
       - bufferutil
       - supports-color
       - typescript
       - utf-8-validate
 
-  '@percy/cli-command@1.33.1(supports-color@10.2.2)(typescript@6.0.3)':
+  '@percy/cli-command@1.33.2(supports-color@10.2.2)(typescript@6.0.3)':
     dependencies:
-      '@percy/config': 1.33.1(typescript@6.0.3)
-      '@percy/core': 1.33.1(supports-color@10.2.2)(typescript@6.0.3)
-      '@percy/logger': 1.33.1
+      '@percy/config': 1.33.2(typescript@6.0.3)
+      '@percy/core': 1.33.2(supports-color@10.2.2)(typescript@6.0.3)
+      '@percy/logger': 1.33.2
       glob-to-regexp: 0.4.1
     optionalDependencies:
       snyk-nodejs-lockfile-parser: 2.10.4(supports-color@10.2.2)
@@ -4877,36 +4865,36 @@ snapshots:
       - typescript
       - utf-8-validate
 
-  '@percy/cli-config@1.33.1(supports-color@10.2.2)(typescript@6.0.3)':
+  '@percy/cli-config@1.33.2(supports-color@10.2.2)(typescript@6.0.3)':
     dependencies:
-      '@percy/cli-command': 1.33.1(supports-color@10.2.2)(typescript@6.0.3)
+      '@percy/cli-command': 1.33.2(supports-color@10.2.2)(typescript@6.0.3)
     transitivePeerDependencies:
       - bufferutil
       - supports-color
       - typescript
       - utf-8-validate
 
-  '@percy/cli-doctor@1.33.1(supports-color@10.2.2)(typescript@6.0.3)':
+  '@percy/cli-doctor@1.33.2(supports-color@10.2.2)(typescript@6.0.3)':
     dependencies:
-      '@percy/cli-command': 1.33.1(supports-color@10.2.2)(typescript@6.0.3)
-      '@percy/client': 1.33.1(supports-color@10.2.2)(typescript@6.0.3)
-      '@percy/config': 1.33.1(typescript@6.0.3)
-      '@percy/core': 1.33.1(supports-color@10.2.2)(typescript@6.0.3)
-      '@percy/env': 1.33.1
-      '@percy/logger': 1.33.1
-      '@percy/monitoring': 1.33.1(supports-color@10.2.2)(typescript@6.0.3)
-      minimatch: 9.0.9
-      ws: 8.21.2
+      '@percy/cli-command': 1.33.2(supports-color@10.2.2)(typescript@6.0.3)
+      '@percy/client': 1.33.2(supports-color@10.2.2)(typescript@6.0.3)
+      '@percy/config': 1.33.2(typescript@6.0.3)
+      '@percy/core': 1.33.2(supports-color@10.2.2)(typescript@6.0.3)
+      '@percy/env': 1.33.2
+      '@percy/logger': 1.33.2
+      '@percy/monitoring': 1.33.2(supports-color@10.2.2)(typescript@6.0.3)
+      minimatch: 5.1.9
+      ws: 8.23.1
     transitivePeerDependencies:
       - bufferutil
       - supports-color
       - typescript
       - utf-8-validate
 
-  '@percy/cli-exec@1.33.1(supports-color@10.2.2)(typescript@6.0.3)':
+  '@percy/cli-exec@1.33.2(supports-color@10.2.2)(typescript@6.0.3)':
     dependencies:
-      '@percy/cli-command': 1.33.1(supports-color@10.2.2)(typescript@6.0.3)
-      '@percy/logger': 1.33.1
+      '@percy/cli-command': 1.33.2(supports-color@10.2.2)(typescript@6.0.3)
+      '@percy/logger': 1.33.2
       cross-spawn: 7.0.6
       which: 2.0.2
     transitivePeerDependencies:
@@ -4915,16 +4903,16 @@ snapshots:
       - typescript
       - utf-8-validate
 
-  '@percy/cli-pdf@1.33.1':
+  '@percy/cli-pdf@1.33.2':
     dependencies:
-      '@percy/logger': 1.33.1
+      '@percy/logger': 1.33.2
     optionalDependencies:
       pdfjs-dist: 4.10.38
     optional: true
 
-  '@percy/cli-snapshot@1.33.1(supports-color@10.2.2)(typescript@6.0.3)':
+  '@percy/cli-snapshot@1.33.2(supports-color@10.2.2)(typescript@6.0.3)':
     dependencies:
-      '@percy/cli-command': 1.33.1(supports-color@10.2.2)(typescript@6.0.3)
+      '@percy/cli-command': 1.33.2(supports-color@10.2.2)(typescript@6.0.3)
       yaml: 2.9.1
     transitivePeerDependencies:
       - bufferutil
@@ -4932,9 +4920,9 @@ snapshots:
       - typescript
       - utf-8-validate
 
-  '@percy/cli-upload@1.33.1(supports-color@10.2.2)(typescript@6.0.3)':
+  '@percy/cli-upload@1.33.2(supports-color@10.2.2)(typescript@6.0.3)':
     dependencies:
-      '@percy/cli-command': 1.33.1(supports-color@10.2.2)(typescript@6.0.3)
+      '@percy/cli-command': 1.33.2(supports-color@10.2.2)(typescript@6.0.3)
       fast-glob: 3.3.3
       probe-image-size: 7.4.0(supports-color@10.2.2)
     transitivePeerDependencies:
@@ -4943,54 +4931,54 @@ snapshots:
       - typescript
       - utf-8-validate
 
-  '@percy/cli@1.33.1(supports-color@10.2.2)(typescript@6.0.3)':
+  '@percy/cli@1.33.2(supports-color@10.2.2)(typescript@6.0.3)':
     dependencies:
-      '@percy/cli-app': 1.33.1(supports-color@10.2.2)(typescript@6.0.3)
-      '@percy/cli-build': 1.33.1(supports-color@10.2.2)(typescript@6.0.3)
-      '@percy/cli-command': 1.33.1(supports-color@10.2.2)(typescript@6.0.3)
-      '@percy/cli-config': 1.33.1(supports-color@10.2.2)(typescript@6.0.3)
-      '@percy/cli-doctor': 1.33.1(supports-color@10.2.2)(typescript@6.0.3)
-      '@percy/cli-exec': 1.33.1(supports-color@10.2.2)(typescript@6.0.3)
-      '@percy/cli-snapshot': 1.33.1(supports-color@10.2.2)(typescript@6.0.3)
-      '@percy/cli-upload': 1.33.1(supports-color@10.2.2)(typescript@6.0.3)
-      '@percy/client': 1.33.1(supports-color@10.2.2)(typescript@6.0.3)
-      '@percy/logger': 1.33.1
+      '@percy/cli-app': 1.33.2(supports-color@10.2.2)(typescript@6.0.3)
+      '@percy/cli-build': 1.33.2(supports-color@10.2.2)(typescript@6.0.3)
+      '@percy/cli-command': 1.33.2(supports-color@10.2.2)(typescript@6.0.3)
+      '@percy/cli-config': 1.33.2(supports-color@10.2.2)(typescript@6.0.3)
+      '@percy/cli-doctor': 1.33.2(supports-color@10.2.2)(typescript@6.0.3)
+      '@percy/cli-exec': 1.33.2(supports-color@10.2.2)(typescript@6.0.3)
+      '@percy/cli-snapshot': 1.33.2(supports-color@10.2.2)(typescript@6.0.3)
+      '@percy/cli-upload': 1.33.2(supports-color@10.2.2)(typescript@6.0.3)
+      '@percy/client': 1.33.2(supports-color@10.2.2)(typescript@6.0.3)
+      '@percy/logger': 1.33.2
     transitivePeerDependencies:
       - bufferutil
       - supports-color
       - typescript
       - utf-8-validate
 
-  '@percy/client@1.33.1(supports-color@10.2.2)(typescript@6.0.3)':
+  '@percy/client@1.33.2(supports-color@10.2.2)(typescript@6.0.3)':
     dependencies:
-      '@percy/config': 1.33.1(typescript@6.0.3)
-      '@percy/env': 1.33.1
-      '@percy/logger': 1.33.1
+      '@percy/config': 1.33.2(typescript@6.0.3)
+      '@percy/env': 1.33.2
+      '@percy/logger': 1.33.2
       pac-proxy-agent: 7.2.0(supports-color@10.2.2)
       pako: 2.2.0
     transitivePeerDependencies:
       - supports-color
       - typescript
 
-  '@percy/config@1.33.1(typescript@6.0.3)':
+  '@percy/config@1.33.2(typescript@6.0.3)':
     dependencies:
-      '@percy/logger': 1.33.1
+      '@percy/logger': 1.33.2
       ajv: 8.20.0
       cosmiconfig: 8.3.6(typescript@6.0.3)
       yaml: 2.9.1
     transitivePeerDependencies:
       - typescript
 
-  '@percy/core@1.33.1(supports-color@10.2.2)(typescript@6.0.3)':
+  '@percy/core@1.33.2(supports-color@10.2.2)(typescript@6.0.3)':
     dependencies:
       '@grpc/grpc-js': 1.14.4
       '@grpc/proto-loader': 0.8.1
-      '@percy/client': 1.33.1(supports-color@10.2.2)(typescript@6.0.3)
-      '@percy/config': 1.33.1(typescript@6.0.3)
-      '@percy/dom': 1.33.1
-      '@percy/logger': 1.33.1
-      '@percy/monitoring': 1.33.1(supports-color@10.2.2)(typescript@6.0.3)
-      '@percy/webdriver-utils': 1.33.1(supports-color@10.2.2)(typescript@6.0.3)
+      '@percy/client': 1.33.2(supports-color@10.2.2)(typescript@6.0.3)
+      '@percy/config': 1.33.2(typescript@6.0.3)
+      '@percy/dom': 1.33.2
+      '@percy/logger': 1.33.2
+      '@percy/monitoring': 1.33.2(supports-color@10.2.2)(typescript@6.0.3)
+      '@percy/webdriver-utils': 1.33.2(supports-color@10.2.2)(typescript@6.0.3)
       adm-zip: 0.6.0
       busboy: 1.6.0
       content-disposition: 0.5.4
@@ -5002,45 +4990,45 @@ snapshots:
       pako: 2.2.0
       path-to-regexp: 6.3.0
       rimraf: 3.0.2
-      ws: 8.21.2
+      ws: 8.23.1
       yaml: 2.9.1
     optionalDependencies:
-      '@percy/cli-doctor': 1.33.1(supports-color@10.2.2)(typescript@6.0.3)
-      '@percy/cli-pdf': 1.33.1
+      '@percy/cli-doctor': 1.33.2(supports-color@10.2.2)(typescript@6.0.3)
+      '@percy/cli-pdf': 1.33.2
     transitivePeerDependencies:
       - bufferutil
       - supports-color
       - typescript
       - utf-8-validate
 
-  '@percy/dom@1.33.1': {}
+  '@percy/dom@1.33.2': {}
 
-  '@percy/env@1.33.1':
+  '@percy/env@1.33.2':
     dependencies:
-      '@percy/logger': 1.33.1
+      '@percy/logger': 1.33.2
 
-  '@percy/logger@1.33.1': {}
+  '@percy/logger@1.33.2': {}
 
-  '@percy/monitoring@1.33.1(supports-color@10.2.2)(typescript@6.0.3)':
+  '@percy/monitoring@1.33.2(supports-color@10.2.2)(typescript@6.0.3)':
     dependencies:
-      '@percy/config': 1.33.1(typescript@6.0.3)
-      '@percy/logger': 1.33.1
-      '@percy/sdk-utils': 1.33.1(supports-color@10.2.2)
+      '@percy/config': 1.33.2(typescript@6.0.3)
+      '@percy/logger': 1.33.2
+      '@percy/sdk-utils': 1.33.2(supports-color@10.2.2)
       systeminformation: 5.33.1
     transitivePeerDependencies:
       - supports-color
       - typescript
 
-  '@percy/sdk-utils@1.33.1(supports-color@10.2.2)':
+  '@percy/sdk-utils@1.33.2(supports-color@10.2.2)':
     dependencies:
       pac-proxy-agent: 7.2.0(supports-color@10.2.2)
     transitivePeerDependencies:
       - supports-color
 
-  '@percy/webdriver-utils@1.33.1(supports-color@10.2.2)(typescript@6.0.3)':
+  '@percy/webdriver-utils@1.33.2(supports-color@10.2.2)(typescript@6.0.3)':
     dependencies:
-      '@percy/config': 1.33.1(typescript@6.0.3)
-      '@percy/sdk-utils': 1.33.1(supports-color@10.2.2)
+      '@percy/config': 1.33.2(typescript@6.0.3)
+      '@percy/sdk-utils': 1.33.2(supports-color@10.2.2)
     transitivePeerDependencies:
       - supports-color
       - typescript
@@ -5250,7 +5238,7 @@ snapshots:
       lodash.values: 4.3.0
       object-hash: 3.0.0
       packageurl-js: 2.0.1
-      semver: 7.8.5
+      semver: 7.8.6
       tslib: 2.8.1
     optional: true
 
@@ -5889,7 +5877,7 @@ snapshots:
       '@pnpm/crypto.base32-hash': 1.0.1
       '@pnpm/types': 8.9.0
       encode-registry: 3.0.1
-      semver: 7.8.5
+      semver: 7.8.6
     optional: true
 
   dequal@2.0.3: {}
@@ -6578,7 +6566,7 @@ snapshots:
     dependencies:
       brace-expansion: 1.1.18
 
-  minimatch@9.0.9:
+  minimatch@5.1.9:
     dependencies:
       brace-expansion: 2.1.4
 
@@ -7039,7 +7027,7 @@ snapshots:
       lodash.topairs: 4.3.0
       micromatch: 4.0.8
       p-map: 4.0.0
-      semver: 7.8.5
+      semver: 7.8.6
       snyk-config: 5.3.0(supports-color@10.2.2)
       tslib: 1.14.1
       uuid: 11.1.1
@@ -7472,8 +7460,6 @@ snapshots:
       strip-ansi: 7.2.0
 
   wrappy@1.0.2: {}
-
-  ws@8.21.2: {}
 
   ws@8.23.1: {}
 
