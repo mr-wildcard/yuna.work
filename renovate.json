@@ -4,6 +4,12 @@
   "ignoreDeps": ["tailwindcss", "@tailwindcss/vite"],
   "rangeStrategy": "pin",
   "minimumReleaseAge": "2 days",
+  "lockFileMaintenance": {
+    "enabled": true,
+    "automerge": true,
+    "minimumReleaseAge": null,
+    "description": "Refresh transitive dependencies that no direct bump touches. A regenerated lock file has no release timestamp, so the release-age check would stay pending forever and block automerge; pnpm still applies its own 1-day minimumReleaseAge while resolving"
+  },
   "packageRules": [
     {
       "matchUpdateTypes": ["minor", "patch"],
