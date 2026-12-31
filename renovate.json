@@ -4,6 +4,11 @@
   "ignoreDeps": ["tailwindcss", "@tailwindcss/vite"],
   "rangeStrategy": "pin",
   "minimumReleaseAge": "2 days",
+  "osvVulnerabilityAlerts": true,
+  "vulnerabilityAlerts": {
+    "labels": ["security"],
+    "description": "Dependabot alerts feed these fix PRs, but only for direct dependencies; transitive fixes outside the parent's range need an override in pnpm-workspace.yaml"
+  },
   "lockFileMaintenance": {
     "enabled": true,
     "automerge": true,
@@ -44,6 +49,11 @@
       "matchPackageNames": ["typescript"],
       "allowedVersions": "<7.0.0",
       "description": "TS 7 removes the programmatic API astro check needs; unpin once https://github.com/withastro/roadmap/discussions/1321 lands"
+    },
+    {
+      "matchDepTypes": ["pnpm-workspace.overrides"],
+      "rangeStrategy": "replace",
+      "description": "Security overrides are floors (^x.y.z): keep them as ranges so lock file maintenance picks up later patches, instead of pinning them"
     }
   ]
 }
