@@ -17,7 +17,7 @@
   },
   "dependencies": {
     "@fontsource-variable/dm-sans": "5.3.1",
-    "astro": "7.5.3",
+    "astro": "7.5.4",
     "astro-icon": "1.2.0",
     "tailwind-merge": "3.7.3"
   },
@@ -29,7 +29,7 @@
     "@tailwindcss/vite": "4.2.2",
     "@types/node": "26.6.12",
     "autoprefixer": "10.7.1",
-    "cssnano": "10.2.0",
+    "cssnano": "10.3.0",
     "dotenv": "18.0.10",
     "fast-xml-parser": "5.12.2",
     "postcss": "8.5.35",
