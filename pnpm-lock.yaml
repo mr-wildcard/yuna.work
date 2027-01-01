@@ -193,8 +193,8 @@ importers:
   .:
     dependencies:
       '@fontsource-variable/dm-sans':
-        specifier: 6.0.1
-        version: 6.0.1
+        specifier: 6.0.2
+        version: 6.0.2
       astro:
         specifier: 7.5.5
         version: 7.5.5(@types/node@26.6.12)(esbuild@0.28.2)(jiti@2.7.0)(yaml@2.9.1)
@@ -830,8 +830,8 @@ packages:
     cpu: [x64]
     os: [win32]
 
-  '@fontsource-variable/dm-sans@6.0.1':
-    resolution: {integrity: sha512-NXYgAz6Vo5EysD6x3RMBwYd8tjtoy5ZYGzZmwVUaeZibDHbkgduquIQnaba653dzoCbQdXCURIGOHoBZUCpMDA==}
+  '@fontsource-variable/dm-sans@6.0.2':
+    resolution: {integrity: sha512-YUmSt85eXsQp4d9QtHAVQcXWaPfL9YSSTeF2P1wIcBJZ6XbcczKXuif+/r8tW7IFpk7hgtbugrqCRNv5160fFA==}
 
   '@grpc/grpc-js@1.14.7':
     resolution: {integrity: sha512-W4W/fcBMGRVtG6dW2c7cw2mnpS3hvbBd+oQXjh2iYFTZDk1JJmcNqkM5KSaPubQpamlUUurrlb7G1s9NJeERmQ==}
@@ -4216,7 +4216,7 @@ snapshots:
   '@esbuild/win32-x64@0.28.2':
     optional: true
 
-  '@fontsource-variable/dm-sans@6.0.1': {}
+  '@fontsource-variable/dm-sans@6.0.2': {}
 
   '@grpc/grpc-js@1.14.7':
     dependencies:
